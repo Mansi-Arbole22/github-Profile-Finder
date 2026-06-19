@@ -58,6 +58,6 @@ async function getProfile() {
 
     } catch {
 
-        container.innerHTML = `<p class="error">User not found</p>`;
+        container.innerHTML = `<p class="error">User no  found</p>`;
     }
 }
