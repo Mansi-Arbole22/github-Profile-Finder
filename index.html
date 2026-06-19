@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Profile Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="search-panel">
+        <div class="search-content">
+            <h1>GitHub Profile Finder</h1>
+            <p>Search any GitHub developer profile instantly</p>
+
+            <div class="search-box">
+                <input type="text" id="username" placeholder="Enter GitHub username">
+                <button onclick="getProfile()">Search</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="result-panel">
+        <div id="profile-container" class="profile-container">
+
+            <div class="placeholder">
+                <h2>🔍 Search GitHub User</h2>
+                <p>Profile details will appear here</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
